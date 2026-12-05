@@ -1,0 +1,6 @@
+[
+  { "id": "omo", "name": "Omo Olatoye", "role": "Key Digital Facilitator", "bio": "Chartered HR professional, people strategist and author of EVOLVE: From Invisible to Unstoppable in the Age of AI. Founder of AliignPSP. Omo mentors emerging innovators and brings technology, creativity and human development together for young people.", "order": 1 },
+  { "id": "chair", "name": "", "role": "Chair", "bio": "", "placeholder": true, "order": 2 },
+  { "id": "treasurer", "name": "", "role": "Treasurer", "bio": "", "placeholder": true, "order": 3 },
+  { "id": "secretary", "name": "", "role": "Secretary", "bio": "", "placeholder": true, "order": 4 }
+]
